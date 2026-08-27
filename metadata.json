@@ -1,0 +1,6 @@
+{
+  "name": "Appointify SaaS",
+  "description": "Multi-user appointment booking SaaS platform with staff availability schedules, interactive calendar, real-time conflict prevention, automated notifications, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
